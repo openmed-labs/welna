@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Welna — Know your numbers. Own your health story.</title>
+<meta name="description" content="Welna reads Apple Health with your permission, redacts identifiers on your device, and turns ninety days of signals into plain-language reads — and the questions worth bringing to your clinician. iPhone, iOS 17+." />
+<link rel="canonical" href="https://welna.ai/" />
+<meta name="theme-color" content="#F4EFE4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#16180F" media="(prefers-color-scheme: dark)" />
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Welna" />
+<meta property="og:title" content="Welna — Know your numbers. Own your health story." />
+<meta property="og:description" content="Private patient intelligence for iPhone. Identifiers are redacted on your device before anything leaves it." />
+<meta property="og:url" content="https://welna.ai/" />
+<meta property="og:image" content="https://welna.ai/assets/og-cover.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Welna — Know your numbers. Own your health story." />
+<meta name="twitter:description" content="Private patient intelligence for iPhone. Identifiers are redacted on your device before anything leaves it." />
+<meta name="twitter:image" content="https://welna.ai/assets/og-cover.png" />
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="welna-site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Welna",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "iOS 17",
+  "url": "https://welna.ai/",
+  "description": "Private patient intelligence for iPhone. Welna reads Apple Health with your permission, redacts identifiers on your device, and turns ninety days of signals into plain-language reads and questions for your clinician.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "OpenMed", "url": "https://openmed.life/" }
+}
+</script>
+</head>
+<body data-hero="right">
+
+<!-- ───────────── HEADER ───────────── -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Welna home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 18 L17 35 L24 23 L31 35 L39 18" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"></path><circle cx="24" cy="13.5" r="4.4" fill="var(--accent)"></circle></svg>
+      <span class="word">wel·<span class="na">na</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#agent">The agent</a>
+      <a href="#signals">The signals</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#reads">Daily reads</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+      <a class="appstore" href="https://apps.apple.com/app/apple-store/id6776410855?pt=1162420&amp;ct=welna_website&amp;mt=8" aria-label="Download Welna on the App Store">
+        <svg class="glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 1.6c.1 1-.3 2-1 2.8-.7.8-1.7 1.4-2.7 1.3-.1-1 .4-2 1-2.7.7-.8 1.8-1.4 2.7-1.4ZM19.6 17c-.5 1.2-.8 1.7-1.4 2.7-.9 1.4-2.2 3.2-3.8 3.2-1.4 0-1.7-.9-3.6-.9-1.9 0-2.3.9-3.6.9-1.6 0-2.8-1.6-3.7-3C1 16.7.7 11.4 2.3 8.6c1.1-2 2.9-3.1 4.6-3.1 1.7 0 2.8 1 4.2 1 1.4 0 2.2-1 4.2-1 1.5 0 3.1.8 4.2 2.3-3.7 2-3.1 7.3.1 9.2Z"></path></svg>
+        <span class="as-txt"><small>Download on the</small><b>App Store</b></span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ───────────── HERO ───────────── -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Private patient intelligence</span>
+      <h1 id="heroHeadline">Know your numbers. Own your <span class="em">health story</span>.</h1>
+      <p class="lead" id="heroSub">Welna reads Apple Health with your permission, redacts identifiers on your device, and turns ninety days of signals into plain-language reads — and the questions worth bringing to your clinician.</p>
+      <div class="hero-cta">
+        <a class="appstore" href="https://apps.apple.com/app/apple-store/id6776410855?pt=1162420&amp;ct=welna_website&amp;mt=8" aria-label="Download Welna on the App Store">
+          <svg class="glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 1.6c.1 1-.3 2-1 2.8-.7.8-1.7 1.4-2.7 1.3-.1-1 .4-2 1-2.7.7-.8 1.8-1.4 2.7-1.4ZM19.6 17c-.5 1.2-.8 1.7-1.4 2.7-.9 1.4-2.2 3.2-3.8 3.2-1.4 0-1.7-.9-3.6-.9-1.9 0-2.3.9-3.6.9-1.6 0-2.8-1.6-3.7-3C1 16.7.7 11.4 2.3 8.6c1.1-2 2.9-3.1 4.6-3.1 1.7 0 2.8 1 4.2 1 1.4 0 2.2-1 4.2-1 1.5 0 3.1.8 4.2 2.3-3.7 2-3.1 7.3.1 9.2Z"></path></svg>
+          <span class="as-txt"><small>Download on the</small><b>App Store</b></span>
+        </a>
+        <a href="#how" class="btn btn-outline">See how it works</a>
+      </div>
+      <p class="hero-cta micro" style="margin-top:18px;">Requires iOS 17 · Apple Health · read-only</p>
+    </div>
+    <div class="hero-art">
+      <div class="phone shot">
+        <div class="screen">
+          <img class="shot-img" src="assets/shots/01_home.png" width="760" height="1647" decoding="async"
+               alt="Welna Home screen: a Vitality dial based on six signals in view, a 'GPT-5.5 ready · redacted before cloud' card, a 'Prepare for your next visit' workflow, and Apple Health connected over a 90-day window." />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── TRUST STRIP ───────────── -->
+<section class="wrap" style="padding-bottom:clamp(40px,6vw,72px);">
+  <div class="trust reveal">
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 3 7.5 7 9 4-1.5 7-4.8 7-9V6Z"></path><path d="m9 12 2 2 4-4"></path></svg>Redacted on your device, first</div>
+    <div class="item"><span class="v">0</span> identifiers sent</div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>Read-only, never written</div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"></path></svg>Delete anytime</div>
+    <div class="item"><span class="v">90</span>-day signal windows</div>
+  </div>
+</section>
+
+<!-- ───────────── HOW IT WORKS ───────────── -->
+<section id="how" class="section-pad">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps, and your numbers <span class="em">make sense</span>.</h2>
+      <p class="lead">No new wearable, no spreadsheets. Welna works with the Health data already on your phone — and never asks for more than it needs.</p>
+    </div>
+    <div class="steps">
+      <div class="card step reveal">
+        <span class="n">01</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 22l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"></path></svg></div>
+        <h3>Connect Apple Health</h3>
+        <p>Grant read-only access to a handful of health streams. Welna reads what's already there — nothing new to wear, nothing to log by hand.</p>
+        <div class="meta">Read-only · 90-day window</div>
+      </div>
+      <div class="card step reveal">
+        <span class="n">02</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7a11 11 0 0 1-4.6-1"></path><path d="m3 3 18 18"></path><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></div>
+        <h3>Redacted on your device</h3>
+        <p>Names, dates and IDs are stripped locally before anything is sent. Only normalized summaries — never raw records — leave your phone.</p>
+        <div class="meta">0 identifiers · on-device first</div>
+      </div>
+      <div class="card step reveal">
+        <span class="n">03</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M5 3h9l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"></path><path d="M8 13h8M8 17h5"></path></svg></div>
+        <h3>Read, and prepare</h3>
+        <p>Plain-language daily reads, deviation watches, and guided workflows — each one ending in questions for a clinician, never a diagnosis.</p>
+        <div class="meta">Morning · midday · evening</div>
+      </div>
+    </div>
+    <p class="provider-note reveal">
+      <span class="pn-tag">Your account</span>
+      Sign in with ChatGPT, or use your own OpenAI API key — no separate subscription. Your credentials stay on your device, and requests run through your own OpenAI account.
+    </p>
+  </div>
+</section>
+
+<!-- ───────────── WATCH THE AGENT WORK ───────────── -->
+<section id="agent" class="section-pad" style="background:var(--surface-2);border-block:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Watch the agent work</span>
+      <h2>Not a black box — a transcript you can <span class="em">follow</span>.</h2>
+      <p class="lead">Every workflow is a guided agent that pulls your real numbers on demand, redacts before it reaches the cloud, and shows each step as it happens. Nothing is hidden, and nothing leaves un-redacted.</p>
+    </div>
+    <div class="agent-grid">
+      <div class="hero-art reveal">
+        <div class="phone shot">
+          <div class="screen">
+            <img class="shot-img" src="assets/shots/02_run.png" width="760" height="1647" loading="lazy" decoding="async"
+                 alt="A Visit Prep run in progress: completed steps reading Apple Health, redacting on device, searching general guidance, reasoning with GPT-5.5, and generating documents — followed by a draft brief and a suggestion to ask about afternoon fatigue." />
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="agent-steps">
+          <div class="astep">
+            <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+            <div class="at"><b>Read Apple Health</b><span>6 summaries · 90-day window</span></div>
+          </div>
+          <div class="astep">
+            <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+            <div class="at"><b>Redacted on device</b><span>6 identifiers removed · <em>OpenMed PII</em></span></div>
+          </div>
+          <div class="astep">
+            <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+            <div class="at"><b>Searched general guidance</b><span>2 sources · general guidance on fatigue</span></div>
+          </div>
+          <div class="astep">
+            <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+            <div class="at"><b>Reasoning with GPT-5.5</b><span>Done</span></div>
+          </div>
+          <div class="astep">
+            <span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+            <div class="at"><b>Generated documents</b><span>1 document, ready to export</span></div>
+          </div>
+        </div>
+        <div class="suggestion">
+          <span class="slabel"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1h6c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"></path></svg>Suggestion</span>
+          <h3>Ask about afternoon fatigue</h3>
+          <p>Two weeks of afternoon tiredness with occasional headaches. Worth asking whether sleep timing, hydration, or screen breaks could play a role — a question for your clinician, never a conclusion.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── SIGNALS / SCIENCE ───────────── -->
+<section id="signals" class="section-pad">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The signals it reads</span>
+      <h2>Apple Health exposes dozens of signals. Only a <span class="em">handful</span> carry real longevity evidence.</h2>
+      <p class="lead">And the evidence is as much about <em class="it">how</em> you read them — baselines, trends, regularity — as <em class="it">which</em> you read. Welna ranks them, and reads each the way the science asks.</p>
+    </div>
+
+    <div class="shot-pair reveal">
+      <div class="shot-col">
+        <div class="phone shot sm">
+          <div class="screen">
+            <img class="shot-img" src="assets/shots/04_cardio.png" width="760" height="1647" loading="lazy" decoding="async"
+                 alt="Cardio Fitness detail: 39 ml/kg·min, rising, shown on a personal band chart from low to high, with a plain-language explainer of what it means." />
+          </div>
+        </div>
+        <p class="shot-cap"><b>Cardio fitness</b> — read as a trajectory across your own bands, not a single number.</p>
+      </div>
+      <div class="shot-col">
+        <div class="phone shot sm">
+          <div class="screen">
+            <img class="shot-img" src="assets/shots/05_sleep.png" width="760" height="1647" loading="lazy" decoding="async"
+                 alt="Sleep Regularity detail: bedtime varies by about 22 minutes, with 11 of 14 nights inside your usual window, shown on a two-week bedtime chart." />
+          </div>
+        </div>
+        <p class="shot-cap"><b>Sleep regularity</b> — when you sleep matters almost as much as how long.</p>
+      </div>
+    </div>
+
+    <div class="tier-block reveal">
+      <div class="tier-lbl"><span class="tier-tag t1">Tier 1 · Longevity drivers</span><span class="cap">The modifiable few that move the needle most.</span></div>
+      <div class="signal-rows">
+        <div class="srow"><div class="sname">Cardio fitness</div><div class="swhy">The single strongest measure of long-term health you can change. Welna tracks the <em>trajectory</em>, not a single number, and celebrates band changes.</div></div>
+        <div class="srow"><div class="sname">Daily movement</div><div class="swhy">Risk falls steeply up to ~7,000–8,500 steps, then flattens. Consistency beats heroic days — never a guilt streak.</div></div>
+        <div class="srow"><div class="sname">Sleep — duration &amp; regularity</div><div class="swhy">Irregular sleep <em>timing</em> predicts outcomes even independent of duration. Regularity is reported as its own win.</div></div>
+        <div class="srow"><div class="sname">Resting heart rate</div><div class="swhy">The information is in <em>your</em> slope. A sustained +5 bpm over baseline is an early flag worth watching.</div></div>
+        <div class="srow"><div class="sname">Blood pressure</div><div class="swhy">The best-evidenced number on the list. Home readings track better with outcomes than clinic ones.</div></div>
+      </div>
+    </div>
+
+    <div class="tier-block reveal">
+      <div class="tier-lbl"><span class="tier-tag t2">Tier 2 · Recovery &amp; early warning</span><span class="cap">Read against your own baseline, never a population.</span></div>
+      <div class="signal-rows">
+        <div class="srow"><div class="sname">HRV</div><div class="swhy">Meaningful only against your own baseline. Held back until enough nights are collected — then read versus your personal band.</div></div>
+        <div class="srow"><div class="sname">Respiratory rate</div><div class="swhy">An elevation of ~+2 breaths/min over baseline often precedes illness by a day or two. A quiet deviation watch.</div></div>
+        <div class="srow"><div class="sname">Wrist temperature &amp; blood oxygen</div><div class="swhy">Deviations, not absolutes — combined into one calm read: <em>your body may be working on something.</em></div></div>
+      </div>
+    </div>
+
+    <div class="tier-block reveal">
+      <div class="tier-lbl"><span class="tier-tag t3">Tier 3 · Functional aging</span><span class="cap">Slow trends the phone collects passively.</span></div>
+      <div class="signal-rows">
+        <div class="srow"><div class="sname">Gait speed</div><div class="swhy">The "sixth vital sign" — among the strongest functional predictors of longevity. A slow-trend watch, never day-to-day.</div></div>
+        <div class="srow"><div class="sname">Walking steadiness</div><div class="swhy">Apple's mobility metrics flag fall risk years early. A periodic mention, with a conversation prompt if it declines.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── PRIVACY (forest) ───────────── -->
+<section id="privacy" class="forest section-pad">
+  <div class="wrap priv-grid">
+    <div class="reveal">
+      <span class="eyebrow">Privacy</span>
+      <h2 class="display" style="font-size:clamp(34px,5vw,56px);margin-top:14px;">Privacy, stated as <span class="em">architecture</span>.</h2>
+      <p class="lead" style="margin-top:22px;max-width:42ch;">Not a promise in a policy — a property of how Welna is built. Redaction happens on your device, before the first byte leaves it.</p>
+      <div class="priv-facts">
+        <div class="fact"><div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.2 3 7.5 7 9 4-1.5 7-4.8 7-9V6Z"></path><path d="m9 12 2 2 4-4"></path></svg></div><div class="ftxt"><b>On-device redaction first</b><span>Names, dates and IDs are stripped by the OpenMed PII model (~40 MB) before anything is sent.</span></div></div>
+        <div class="fact"><div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="9" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></div><div class="ftxt"><b><span class="fbig">0</span> identifiers sent</b><span>Only normalized health summaries leave your phone — never raw records.</span></div></div>
+        <div class="fact"><div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"></path></svg></div><div class="ftxt"><b>Cloud calls are consent-gated</b><span>Nothing reaches OpenAI until you tap <em>Continue</em>. You can decline and keep everything that runs on-device.</span></div></div>
+        <div class="fact"><div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"></path></svg></div><div class="ftxt"><b>Delete anytime</b><span>Your history is inspectable and erasable. It never syncs to iCloud. You stay in control.</span></div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="priv-shots">
+        <div class="phone shot back">
+          <div class="screen">
+            <img class="shot-img" src="assets/shots/09_consent.png" width="760" height="1647" loading="lazy" decoding="async"
+                 alt="Consent screen: 'Send your redacted request to OpenAI?' listing your redacted notes and normalized Apple Health summaries, with Continue with OpenAI and Not now options." />
+          </div>
+        </div>
+        <div class="phone shot front">
+          <div class="screen">
+            <img class="shot-img" src="assets/shots/08_welcome.png" width="760" height="1647" loading="lazy" decoding="async"
+                 alt="Onboarding privacy step: a 'What leaves your phone' table showing a name, date of birth and NHS number marked REMOVED, while the user's symptom notes are marked KEPT." />
+          </div>
+        </div>
+      </div>
+      <p class="priv-note">Summaries are sent to OpenAI (GPT-5.5) under your own account to prepare briefs. They're used only to return your result — never to train models. Redaction is automated, so Welna always asks you to review your own text first.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── WORKFLOWS ───────────── -->
+<section id="workflows" class="section-pad">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Guided workflows</span>
+      <h2>Four ways to walk in <span class="em">prepared</span>.</h2>
+      <p class="lead">Each workflow turns your notes and ninety days of signals into something you can hand to a clinician — questions, not conclusions. Every brief ends the same way: <em class="it">not medical advice.</em></p>
+    </div>
+    <div class="wf-list">
+      <div class="card wf reveal">
+        <div class="wic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M5 3h9l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"></path><path d="M9 13h6M9 17h4"></path></svg></div>
+        <div><div class="weyebrow">Visit Prep</div><h3>Prepare for your visit</h3><p>Turn recent signals into focused questions for your next appointment — with the trends that prompted them attached.</p></div>
+      </div>
+      <div class="card wf reveal">
+        <div class="wic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v6l-5 8a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3l-5-8V3"></path><path d="M8 3h8M7.5 14h9"></path></svg></div>
+        <div><div class="weyebrow">Explain Results</div><h3>Make sense of results</h3><p>Plain-language reads of lab and test results, set in the context of your own ninety-day baseline — never alarm language.</p></div>
+      </div>
+      <div class="card wf reveal">
+        <div class="wic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="13" height="13" rx="3" transform="rotate(-45 9.5 14.5)"></rect><path d="m9 12 4 4"></path></svg></div>
+        <div><div class="weyebrow">Medication Review</div><h3>Review your medications</h3><p>A calm summary of what you take and what to ask about — interactions and timing worth raising, gathered in one place.</p></div>
+      </div>
+      <div class="card wf reveal">
+        <div class="wic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M5 3h9l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"></path><path d="M9 13h6M9 17h4M9 9h2"></path></svg></div>
+        <div><div class="weyebrow">Document Summary</div><h3>Summarize a document</h3><p>Scan or paste a letter, report or discharge note. OCR and redaction run on-device, then Welna distills it to plain language.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── DAILY READS / BRIEFS ───────────── -->
+<section id="reads" class="section-pad" style="background:var(--surface-2);border-block:1px solid var(--line);">
+  <div class="wrap">
+    <div class="reads-head reveal">
+      <div>
+        <span class="eyebrow">Daily reads &amp; briefs</span>
+        <h2 style="font-family:var(--font-display);font-weight:500;line-height:1.06;letter-spacing:-.02em;font-size:clamp(34px,5.2vw,58px);margin:14px 0 0;">Cadenced reads, in plain words — and <span class="em" style="font-style:italic;color:var(--accent)">quieter</span> when nothing changed.</h2>
+        <p class="lead" style="margin-top:20px;max-width:50ch;">The interpretive heart of Welna. Every figure, streak and trend is computed <em class="it">entirely on your device</em> — offline, with no consent gate — straight from your own Apple Health series. No streaks to chase, no badges, no alarm language. The strongest warning it gives is <em class="it">your body may be working on something.</em></p>
+      </div>
+      <div class="hero-art">
+        <div class="phone shot sm">
+          <div class="screen">
+            <img class="shot-img" src="assets/shots/07_journal.png" width="760" height="1652" loading="lazy" decoding="async"
+                 alt="The Journal tab, 'Noticed & kept': today's read noting an active day with steps and distance above the usual range, above saved runs including a Medication Review and Visit Prep briefs." />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reads-grid">
+      <div class="card read reveal">
+        <div class="rwhen"><span class="rkind">Morning · Recovery</span><span class="rtime">08:00</span></div>
+        <p class="rquote">You slept <em>7.1 hours</em> — your best week this month. Overnight heart rate held inside your usual band.</p>
+        <div class="rfoot">Recovery <span class="dot"></span> learned from your own nights</div>
+      </div>
+      <div class="card read reveal">
+        <div class="rwhen"><span class="rkind">Midday · Momentum</span><span class="rtime">12:30</span></div>
+        <p class="rquote">You're <em>tracking ahead</em> of your usual pace by this hour — a few minutes of movement now keeps the day on track.</p>
+        <div class="rfoot">One nudge <span class="dot"></span> from your own data</div>
+      </div>
+      <div class="card read reveal">
+        <div class="rwhen"><span class="rkind">Evening · Day closed</span><span class="rtime">21:30</span></div>
+        <p class="rquote">A steady day, in range. A bedtime around <em>11pm</em> would keep this week's sleep timing consistent.</p>
+        <div class="rfoot">Closure <span class="dot"></span> regularity is the win</div>
+      </div>
+    </div>
+    <div class="digest reveal">
+      <span class="dlabel">Ninety-day summary &amp; weekly digest</span>
+      <span class="dtext">Your signals, in <em>brief</em> — with an optional GPT narration that only ever appears <em>after</em> you've given consent.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── FINAL CTA ───────────── -->
+<section class="forest section-pad final">
+  <div class="wrap">
+    <span class="eyebrow">Welna</span>
+    <h2>Know your numbers. Own your <span class="em">health story</span>.</h2>
+    <p class="lead">Ninety days of signals, redacted on your device and read in plain language. Walk into your next visit prepared.</p>
+    <div class="fcta">
+      <a class="appstore" href="https://apps.apple.com/app/apple-store/id6776410855?pt=1162420&amp;ct=welna_website&amp;mt=8" aria-label="Download Welna on the App Store">
+        <svg class="glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.3 1.6c.1 1-.3 2-1 2.8-.7.8-1.7 1.4-2.7 1.3-.1-1 .4-2 1-2.7.7-.8 1.8-1.4 2.7-1.4ZM19.6 17c-.5 1.2-.8 1.7-1.4 2.7-.9 1.4-2.2 3.2-3.8 3.2-1.4 0-1.7-.9-3.6-.9-1.9 0-2.3.9-3.6.9-1.6 0-2.8-1.6-3.7-3C1 16.7.7 11.4 2.3 8.6c1.1-2 2.9-3.1 4.6-3.1 1.7 0 2.8 1 4.2 1 1.4 0 2.2-1 4.2-1 1.5 0 3.1.8 4.2 2.3-3.7 2-3.1 7.3.1 9.2Z"></path></svg>
+        <span class="as-txt"><small>Download on the</small><b>App Store</b></span>
+      </a>
+    </div>
+    <p class="micro">Requires iOS 17 · Apple Health · read-only · free to start</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ───────────── FOOTER ───────────── -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" style="margin-bottom:0;">
+          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true" style="width:28px;height:28px;"><path d="M9 18 L17 35 L24 23 L31 35 L39 18" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ink)"></path><circle cx="24" cy="13.5" r="4.4" fill="var(--accent)"></circle></svg>
+          <span class="word">wel·<span class="na">na</span></span>
+        </a>
+        <p>Private patient intelligence. Welna reads your health record so you can understand it — and prepares conversations, never conclusions.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <a href="#how">How it works</a>
+        <a href="#agent">The agent</a>
+        <a href="#signals">The signals</a>
+        <a href="#reads">Daily reads</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="https://agent.openmed.life/privacy">Privacy &amp; security</a>
+        <a href="https://agent.openmed.life/legal/support/">Support</a>
+        <a href="mailto:support@openmed.life">Contact</a>
+        <a href="https://apps.apple.com/app/apple-store/id6776410855?pt=1162420&amp;ct=welna_website&amp;mt=8">Download</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="legal"><em>Welna prepares conversations, not conclusions.</em> Not medical advice.</span>
+      <span class="copy">© 2026 Welna · an OpenMed app</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* nav shadow on scroll */
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>8);},{passive:true});
+
+/* theme toggle (persisted, honors system preference on first visit) */
+const root=document.documentElement;
+const THEME_KEY='welna-site-theme';
+function applyTheme(t){root.setAttribute('data-theme',t);}
+try{
+  const saved=localStorage.getItem(THEME_KEY);
+  if(saved){applyTheme(saved);}
+  else if(matchMedia('(prefers-color-scheme: dark)').matches){applyTheme('dark');}
+}catch(e){}
+document.getElementById('themeBtn').addEventListener('click',()=>{
+  const next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+  applyTheme(next);try{localStorage.setItem(THEME_KEY,next);}catch(e){}
+});
+
+/* scroll reveal */
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
